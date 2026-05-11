@@ -1,0 +1,16 @@
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+create-hms-cli/node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment files
+*.env
+
+# OS
+.DS_Store
+
+# VS Code
+.vscode/

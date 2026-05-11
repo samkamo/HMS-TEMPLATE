@@ -1,0 +1,12 @@
+{
+  "name": "create-hms-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI to scaffold the HMS template",
+  "bin": {
+    "create-hms": "./index.js"
+  },
+  "dependencies": {
+    "degit": "^2.8.4",
+    "ora": "^6.1.2"
+  }
+}
